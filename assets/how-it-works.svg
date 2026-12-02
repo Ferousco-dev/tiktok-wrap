@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="how-it-works-title how-it-works-desc" id="how-it-works-root">
+        <title id="how-it-works-title">How Scrollback works</title>
+        <desc id="how-it-works-desc">A TikTok export is parsed and analysed inside the browser; only short text goes to Gemini, and a guard drops any AI text with numbers the analytics did not produce before the story is built.</desc>
+        <defs>
+      <style>#how-it-works-root { --color-paper:  #f5f0e6;
+      --color-ink:    #111111;
+      --color-muted:  #4a4540;
+      --color-accent: #c8361a;
+      --font-sans:    'Geist', system-ui, sans-serif;
+      --font-serif:   'Instrument Serif', 'Noto Serif', serif;
+      --font-mono:    'Geist Mono', ui-monospace, monospace; }
+      #how-it-works-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #how-it-works-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#how-it-works-root .diagram-container { overflow-x: visible; }
+}</style>
+          <marker id="how-it-works-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4a4540"/></marker>
+          <marker id="how-it-works-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#c8361a"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f5f0e6"/>
+
+        <!-- zones -->
+        <rect x="32" y="80" width="608" height="256" rx="8" fill="#111111" stroke="#111111" stroke-width="1" stroke-dasharray="4,4" fill-opacity="0.02" stroke-opacity="0.35"/>
+        <rect x="48" y="84" width="88" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="92" y="93" fill="#5b554c" font-size="7.5" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.14em">YOUR BROWSER</text>
+
+        <rect x="700" y="80" width="232" height="256" rx="8" fill="#111111" stroke="#111111" stroke-width="0.8" fill-opacity="0.04" stroke-opacity="0.15"/>
+        <rect x="744" y="84" width="144" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="816" y="93" fill="#5b554c" font-size="7.5" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.14em">GEMINI · 2 CALLS · CACHED</text>
+
+        <!-- arrows -->
+        <line x1="176" y1="144" x2="212" y2="144" stroke="#4a4540" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+        <line x1="376" y1="144" x2="412" y2="144" stroke="#4a4540" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+        <line x1="576" y1="132" x2="716" y2="132" stroke="#4a4540" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+        <line x1="720" y1="156" x2="580" y2="156" stroke="#4a4540" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#how-it-works-arrow)"/>
+        <path d="M 468,176 V 212 Q 468,220 460,220 H 144 Q 136,220 136,228 V 244" fill="none" stroke="#4a4540" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+        <path d="M 524,176 V 260 Q 524,268 532,268 H 716" fill="none" stroke="#4a4540" stroke-width="1.2" marker-end="url(#how-it-works-arrow)"/>
+        <line x1="720" y1="292" x2="420" y2="292" stroke="#c8361a" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#how-it-works-arrow-accent)"/>
+        <line x1="256" y1="280" x2="220" y2="280" stroke="#c8361a" stroke-width="1.2" marker-end="url(#how-it-works-arrow-accent)"/>
+
+        <!-- arrow labels -->
+        <rect x="616" y="112" width="60" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="646" y="121" fill="#4a4540" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">TEXT ONLY</text>
+        <rect x="624" y="164" width="44" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="646" y="173" fill="#4a4540" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">LABELS</text>
+        <rect x="272" y="200" width="52" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="298" y="209" fill="#4a4540" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">NUMBERS</text>
+        <rect x="584" y="248" width="40" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="604" y="257" fill="#4a4540" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">FACTS</text>
+        <rect x="572" y="300" width="56" height="12" rx="2" fill="#f5f0e6"/>
+        <text x="600" y="309" fill="#c8361a" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">CAPTIONS</text>
+
+        <!-- nodes -->
+        <rect x="56" y="112" width="120" height="64" rx="6" fill="#f5f0e6"/>
+        <rect x="56" y="112" width="120" height="64" rx="6" fill="#4a4540" stroke="#5b554c" stroke-width="1" fill-opacity="0.10"/>
+        <text x="116" y="140" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">TikTok ZIP</text>
+        <text x="116" y="158" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">json or txt</text>
+
+        <rect x="216" y="112" width="160" height="64" rx="6" fill="#f5f0e6"/>
+        <rect x="216" y="112" width="160" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+        <text x="296" y="136" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Parser</text>
+        <text x="296" y="152" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">web worker</text>
+        <text x="296" y="165" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">skips DMs, logins, IPs</text>
+
+        <rect x="416" y="112" width="160" height="64" rx="6" fill="#f5f0e6"/>
+        <rect x="416" y="112" width="160" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+        <text x="496" y="140" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Analytics</text>
+        <text x="496" y="158" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">every number, tested</text>
+
+        <rect x="720" y="112" width="192" height="64" rx="6" fill="#f5f0e6"/>
+        <rect x="720" y="112" width="192" height="64" rx="6" fill="#111111" stroke="#111111" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <text x="816" y="140" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Label interests</text>
+        <text x="816" y="158" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">searches · titles · tags</text>
+
+        <rect x="720" y="248" width="192" height="64" rx="6" fill="#f5f0e6"/>
+        <rect x="720" y="248" width="192" height="64" rx="6" fill="#111111" stroke="#111111" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <text x="816" y="276" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Write the story</text>
+        <text x="816" y="294" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">personality · age · captions</text>
+
+        <rect x="256" y="248" width="160" height="64" rx="6" fill="#f5f0e6"/>
+        <rect x="256" y="248" width="160" height="64" rx="6" fill="#c8361a" stroke="#c8361a" stroke-width="1" stroke-dasharray="4,4" fill-opacity="0.05" stroke-opacity="0.60"/>
+        <text x="336" y="276" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Guard</text>
+        <text x="336" y="294" fill="#4a4540" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">drops invented numbers</text>
+
+        <rect x="56" y="248" width="160" height="64" rx="6" fill="#ff4d2e" stroke="#111111" stroke-width="1"/>
+        <text x="136" y="276" fill="#111111" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Story</text>
+        <text x="136" y="294" fill="#111111" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">up to 15 slides</text>
+      </svg>
