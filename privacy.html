@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="How Scrollback handles your TikTok data." />
+    <meta name="theme-color" content="#fafaf7" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Privacy · Scrollback</title>
+    <script type="module" src="/src/privacy.ts"></script>
+  </head>
+  <body>
+    <main class="policy">
+      <a class="back" href="/">← Scrollback</a>
+
+      <h1>Privacy</h1>
+      <p class="muted">Last updated 2 December 2026.</p>
+
+      <div class="short">
+        <p><b>The short version.</b> Scrollback is a personal, open-source tool. We don't sell your data, and we never will. There are no ads, no trackers and no analytics. Your TikTok file is read inside your browser tab and is never uploaded to us.</p>
+      </div>
+
+      <h2>What Scrollback reads</h2>
+      <p>When you give Scrollback your TikTok data export, it reads these parts of it on your own device:</p>
+      <ul>
+        <li>Watch history (when a video started and its link)</li>
+        <li>Likes, favourites and shares</li>
+        <li>Searches</li>
+        <li>Comments you wrote</li>
+        <li>Accounts you follow and accounts that follow you</li>
+      </ul>
+      <p>It skips these without reading them: direct messages, login history, IP addresses, device details, purchases, ads data, contacts and locations.</p>
+
+      <h2>What can leave your browser</h2>
+      <p>Three things can leave this tab. Each one is listed here, along with what it sends.</p>
+      <table>
+        <tr>
+          <th>Feature</th>
+          <th>What is sent, and to whom</th>
+        </tr>
+        <tr>
+          <td><b>AI writing</b><br /><span class="muted">On when the app has a Gemini key</span></td>
+          <td>Short pieces of text (search terms, video titles, hashtags) and the totals Scrollback has already counted go to Google's Gemini API, so it can label your interests and write the words on each slide. It never gets your messages, your links or the file itself. Google's Gemini API terms apply, and on the free tier Google may use what it receives to improve its products.</td>
+        </tr>
+        <tr>
+          <td><b>Video lookup</b><br /><span class="muted">Off unless switched on</span></td>
+          <td>Video IDs go to TikTok's public embed service to fetch titles.</td>
+        </tr>
+        <tr>
+          <td><b>Sign in with TikTok</b><br /><span class="muted">Only if you choose it</span></td>
+          <td>TikTok asks you to approve sharing your display name and profile photo. Our server uses TikTok's one-time sign-in code once, to fetch those two things, and keeps nothing. Your name and photo stay in this tab and are gone when you close it. Signing in doesn't give Scrollback your watch history; that still comes only from the file you choose.</td>
+        </tr>
+      </table>
+
+      <h2>What we don't do</h2>
+      <ul>
+        <li>We don't sell, rent or share your data with anyone.</li>
+        <li>We don't show ads or use tracking or analytics tools.</li>
+        <li>We don't store your TikTok file or your recap on a server.</li>
+        <li>We don't make you create an account.</li>
+        <li>We don't ask for your TikTok password. Sign-in happens on TikTok's own page.</li>
+      </ul>
+
+      <h2>What stays on your device</h2>
+      <p>To save you waiting (and to avoid sending the same text twice), Scrollback keeps Gemini's answers and your sound setting in your browser's local storage. Your recap itself lives in memory and disappears when you close the tab or press Start over. To remove everything, clear this site's data in your browser settings.</p>
+
+      <h2>Children</h2>
+      <p>Scrollback isn't meant for children under 13, which is also TikTok's minimum age.</p>
+
+      <h2>Open source</h2>
+      <p>Scrollback's code is public under the MIT licence, so anyone can check that it does what this page says. Scrollback isn't made by, endorsed by or affiliated with TikTok.</p>
+
+      <h2>Changes and questions</h2>
+      <p>If this policy changes, the date at the top changes with it. Questions are welcome as an issue on Scrollback's GitHub repository.</p>
+    </main>
+  </body>
+</html>
